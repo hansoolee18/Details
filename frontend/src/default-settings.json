@@ -1,0 +1,70 @@
+{
+    "app": {
+        "id": ""
+    },
+    "general": {
+        "theme": "light",
+        "language": "en",
+        "keepSignedIn": false,
+        "sampleRatio": 0.5
+    },
+    "workspace": {
+        "layout": "grid"
+    },
+    "ai": {
+        "model": "vertexai-gemini-2.5-pro",
+        "providers": {
+            "google": {
+                "name": "Google",
+                "apiKey": "",
+                "modelList": [
+                    "gemini-2.0-flash-thinking-exp-01-21",
+                    "gemini-2.0-flash-001",
+                    "gemini-2.0-pro-exp-02-05"
+                ],
+                "textEmbedding": "text-embedding-004"
+            },
+            "openai": {
+                "name": "OpenAI",
+                "apiKey": "",
+                "modelList": ["gpt-4.1-2025-04-14", "gpt-4o-2024-08-06"],
+                "textEmbedding": "text-embedding-3-large"
+            },
+            "vertexai": {
+                "name": "Google Vertex AI",
+                "credentialsPath": "",
+                "modelList": [
+                    "gemini-2.0-flash-thinking-exp-01-21",
+                    "gemini-2.0-flash-001",
+                    "gemini-2.0-pro-exp-02-05",
+                    "gemini-2.5-pro",
+                    "gemini-3-pro-preview"
+                ],
+                "textEmbedding": "gemini-embedding-001"
+            },
+            "ollama": {
+                "name": "Ollama",
+                "modelList": [],
+                "textEmbedding": ""
+            }
+        },
+        "temperature": 1.0,
+        "randomSeed": 42,
+        "cutoff": 300
+    },
+    "devtools": {
+        "showConsole": false,
+        "enableRemoteDebugging": false
+    },
+    "tutorials": {
+        "showGlobal": true,
+        "skipPages": [],
+        "hasRun": false
+    },
+    "transmission": {
+        "path": "",
+        "downloadDir": "",
+        "magnetLink": "magnet:?xt=urn:btih:1614740ac8c94505e4ecb9d88be8bed7b6afddd4&tr=https%3A%2F%2Facademictorrents.com%2Fannounce.php&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+        "fallbackMagnetLink": "magnet:?xt=urn:btih:ba051999301b109eab37d16f027b3f49ade2de13&tr=https%3A%2F%2Facademictorrents.com%2Fannounce.php&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"
+    }
+}

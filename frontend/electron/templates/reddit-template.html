@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Reddit Viewer</title>
+        <style>
+            body {
+                background-color: #1a1a1b;
+                color: #d7dadc;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+            }
+            .post {
+                padding: 20px;
+                border-bottom: 1px solid #343536;
+            }
+            .post-title {
+                font-size: 24px;
+                margin-bottom: 10px;
+            }
+            .post-body {
+                font-size: 16px;
+                line-height: 1.5;
+            }
+            .comments {
+                padding: 20px;
+            }
+
+            .comment {
+                position: relative;
+                margin-left: 20px;
+                padding-left: 10px;
+                margin-bottom: 16px;
+                border-left: 2px solid #343536;
+                min-width: 300px;
+            }
+
+            /* If it's not the first child in its parent .comments container,
+       we add a small horizontal connector at the top of this comment box. */
+            .comment {
+                position: relative;
+                margin-left: 20px;
+                padding-left: 10px;
+                margin-bottom: 16px;
+                border-left: 2px solid #343536;
+            }
+
+            /*
+      If not the first sibling, draw a short horizontal connector at the top,
+      with a small vertical offset (top: 2px) so it aligns with the 2px line thickness.
+    */
+            .comment-author {
+                font-weight: bold;
+            }
+            .comment-body {
+                margin-top: 5px;
+                line-height: 1.5;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="content"></div>
+    </body>
+</html>
